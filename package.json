@@ -1,0 +1,8 @@
+{
+  "name": "e-portafolio",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "groq-sdk": "^0.4.0"
+  }
+}

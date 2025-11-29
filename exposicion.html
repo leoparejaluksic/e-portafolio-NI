@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Portafolio | Exposición</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #050b18;
+      --card: #0b1d35;
+      --text: #f5f7fb;
+      --muted: #9fb0c9;
+      --radius-lg: 20px;
+      --container: min(960px, 100% - 2.5rem);
+      --shadow-soft: 0 18px 45px rgba(0,0,0,0.55);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body { font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: radial-gradient(circle at top, #0f1f3a 0, #050b18 55%, #02040a 100%); color: var(--text); display:flex; flex-direction:column; }
+    .container { width: var(--container); margin: 0 auto; }
+
+    .header { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(18px); background: linear-gradient(to bottom, rgba(5,11,24,0.95), rgba(5,11,24,0.82), transparent); border-bottom: 1px solid rgba(255,255,255,0.04); }
+    .navbar { display:flex; align-items:center; justify-content:space-between; padding: 1rem 0; }
+    .logo { text-decoration:none; font-weight:700; color:var(--text); padding:0.45rem 0.9rem; border-radius:999px; border:1px solid rgba(255,255,255,0.12); }
+    .nav-links { list-style:none; display:flex; gap:1rem; flex-wrap:wrap; }
+    .nav-links a { text-decoration:none; color:var(--muted); padding:0.4rem 0.75rem; border-radius:999px; }
+    .hero { text-align:center; padding:3rem 0 1.8rem; }
+    .hero-title { font-size: clamp(1.8rem, 2.6vw + 1rem, 2.6rem); font-weight:700; margin-bottom:0.6rem; }
+    .hero-sub { color:var(--muted); max-width:720px; margin:0 auto; line-height:1.7; }
+
+    .exposition-card { margin: 1.2rem 0; background: radial-gradient(circle at top left, rgba(74,114,255,0.22), var(--card)); border-radius: var(--radius-lg); padding: 1.2rem; border: 1px solid rgba(255,255,255,0.06); box-shadow: var(--shadow-soft); display:flex; gap:1rem; align-items:center; }
+    .exposition-title { font-size:1.1rem; font-weight:700; }
+    .exposition-desc { color:var(--muted); }
+    .exposition-link { margin-left:auto; text-decoration:none; background: rgba(31,111,255,0.12); color:#cfe3ff; padding:0.5rem 0.9rem; border-radius:999px; border:1px solid rgba(255,255,255,0.06); }
+
+    .footer { margin-top:auto; padding:1.25rem 0; text-align:center; color:var(--muted); font-size:0.9rem; border-top:1px solid rgba(255,255,255,0.06); }
+
+    @media (max-width:600px){ .exposition-card{flex-direction:column; align-items:flex-start;} .exposition-link{margin-left:0;} }
+  </style>
+  <!-- Chatbot styles -->
+  <link rel="stylesheet" href="assets/chatbot.css">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">E-Portafolio</a>
+      <ul class="nav-links">
+        <li><a href="sobre-mi.html">Sobre Nosotros</a></li>
+        <li><a href="apuntes.html">Apuntes</a></li>
+        <li><a href="tareas.html">Tareas</a></li>
+      
+        <li><a href="exposicion.html">Exposición</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-title">Exposición</p>
+      <p class="hero-sub">Aquí encontrarás las presentaciones y exposiciones del curso. Haz clic en el enlace para abrir la presentación en Canva.</p>
+    </section>
+
+    <section class="exposition-list">
+      <article class="exposition-card">
+        <div>
+          <p class="exposition-label">Exposición 1</p>
+          <h2 class="exposition-title">Presentación del proyecto (Canva)</h2>
+          <p class="exposition-desc">Haz clic en el botón para abrir la presentación en Canva.</p>
+        </div>
+        <a class="exposition-link" href="https://www.canva.com/design/DAG5itIf-3g/0nss5ArsfH8NXzRdQhPw9Q/edit?utm_content=DAG5itIf-3g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" rel="noopener noreferrer">Abrir presentación</a>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="footer">© 2025 E-Portafolio | Desarrollado por Grupo NI</footer>
+
+  <script src="assets/chatbot.js" defer></script>
+</body>
+
+</html>
